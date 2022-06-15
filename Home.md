@@ -7,7 +7,7 @@ Welcome to the praktik wiki!
 surfreport/{beachId}
 
 # Метод HTTP
-# ПОЛУЧИТЬ
+## ПОЛУЧИТЬ
 
 # Параметры
 <html>
