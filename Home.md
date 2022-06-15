@@ -58,7 +58,7 @@ curl -I -X GET
 }
 <html>
 <body>
-<!--StartFragment--><p dir="auto" style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><ya-tr-span data-index="180-0" data-translated="true" data-source-lang="en" data-target-lang="ru" data-value="The following table describes each item in the response." data-translation="В следующей таблице описывается каждый элемент ответа." data-type="trSpan" style="box-sizing: border-box; font-size: inherit !important;">В следующей таблице описывается каждый элемент ответа.</ya-tr-span></p>
+В следующей таблице описывается каждый элемент ответа.
 
 Элемент ответа | Описание
 -- | --
